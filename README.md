@@ -10,7 +10,7 @@ Open it on any phone or tablet. No install, no account, no sign-in.
 
 ## The Philosophy: The Final Ten Feet
 
-After 30 years of designing and installing custom AV and smart-home systems, one truth remains: **the final ten feet is everything.**
+After 20+ years of designing and installing custom AV and smart-home systems, one truth remains: **the final ten feet is everything.**
 
 You can engineer flawless audio hardware and a bulletproof network, but the final ten feet is defined entirely by the people on the sofa. The speakers, the lights, the TV and everything in the rack have to disappear so the experience can take over. If someone hesitates at the glass to figure out how to group the kitchen and the patio, the moment is gone.
 
@@ -170,7 +170,7 @@ In professional audio since 1994
 🌐 [mediacontentdelivery.com](https://www.mediacontentdelivery.com) · [10lawsofai.com](https://10lawsofai.com) · [Portfolio](https://ovidemetrian.github.io/my-future-past/)
 ✉️ ovidemetrian@gmail.com
 
-*Lumină, nu vrăjală — light, not trickery.*
+*Lumină, nu vrăjală — light, not trickery, not deception.*
 
 ---
 
