@@ -8,7 +8,7 @@ Phoenix, Arizona
 
 ### The Final Ten Feet
 
-For more than 30 years, I have worked where sophisticated technology
+For more than 20 years, I have worked where sophisticated technology
 finally has to prove itself: in front of the person using it.
 
 I call that space **The Final Ten Feet**.
