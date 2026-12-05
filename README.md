@@ -182,3 +182,6 @@ This is an independent, unofficial UI/UX concept. It is not affiliated with, end
 
 © 2026 Ovi Demetrian / Media Content Delivery, LLC. **All rights reserved.**
 No license is granted to copy, modify, distribute or create derivative works from this code or design without written permission.
+
+## License
+© 2026 Ovidiu Demetrian (Ovi) / Media Content Delivery LLC. All rights reserved. See [LICENSE](LICENSE). No reuse, redistribution or AI training without written permission.
